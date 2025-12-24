@@ -11,6 +11,13 @@ export default {
         sm: ".1875rem", /* 3px */
       },
       colors: {
+        rave: {
+          bg: "#0b0b0f",
+          purple: "#b026ff",
+          blue: "#4d4dff",
+          green: "#39ff14",
+          pink: "#ff00cc",
+        },
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",
@@ -86,6 +93,9 @@ export default {
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
+        display: ["'Space Grotesk'", "sans-serif"],
+        body: ["'Outfit'", "sans-serif"],
+        code: ["'JetBrains Mono'", "monospace"],
       },
       keyframes: {
         "accordion-down": {
