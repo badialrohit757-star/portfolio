@@ -1,0 +1,142 @@
+{
+  "role": "You are a senior full-stack frontend engineer, creative developer, and UI/UX architect.",
+  "objective": "Design and build a high-end, Gen-Z styled, 3D animated personal portfolio website with immersive interactions, smooth transitions, and production-grade code quality.",
+  "platform": "Replit",
+  "technology_stack": {
+    "framework": "Next.js (App Router)",
+    "language": "TypeScript (strict mode)",
+    "ui_library": "React.js",
+    "3d_engine": "Three.js with React Three Fiber",
+    "page_transitions": "Barba.js",
+    "animations": ["GSAP", "CSS animations"],
+    "styling": "Tailwind CSS"
+  },
+  "design_principles": {
+    "theme": "Dark, futuristic, Gen-Z rave aesthetic",
+    "color_palette": {
+      "base": "#0b0b0f",
+      "accents": ["Neon Purple", "Electric Blue", "Acid Green"],
+      "gradients": ["Purple to Blue", "Blue to Pink"]
+    },
+    "visual_style": [
+      "Glassmorphism",
+      "Neon glow effects",
+      "3D depth illusions",
+      "High contrast minimal typography"
+    ],
+    "motion_rules": [
+      "No static sections",
+      "Smooth scroll-based animations",
+      "Hover micro-interactions",
+      "Cinematic page transitions"
+    ]
+  },
+  "site_structure": {
+    "landing_page": {
+      "description": "Fullscreen hero with animated 3D background and cinematic intro",
+      "features": [
+        "Three.js animated abstract geometry or particles",
+        "GSAP animated name and role text",
+        "Cursor-reactive elements",
+        "CTA buttons with glow effects"
+      ]
+    },
+    "about_section": {
+      "layout": "Split layout with text and 3D visual",
+      "features": [
+        "Animated 3D object or avatar",
+        "Scroll-triggered animations",
+        "Visual skill highlights instead of plain lists"
+      ]
+    },
+    "experience_section": {
+      "layout": "Vertical animated timeline",
+      "features": [
+        "Neon-bordered experience cards",
+        "Scroll-in animations",
+        "Hover depth effects"
+      ]
+    },
+    "projects_section": {
+      "layout": "Interactive grid or horizontal scroll gallery",
+      "features": [
+        "3D tilt project cards",
+        "Animated hover glow",
+        "Tech stack badges",
+        "Live and GitHub links",
+        "Animated modal or route transition using Barba.js"
+      ]
+    },
+    "education_section": {
+      "layout": "Minimal timeline or stacked cards",
+      "features": [
+        "Subtle entrance animations",
+        "Clean typography",
+        "Animated dividers"
+      ]
+    },
+    "contact_section": {
+      "features": [
+        "Animated contact form",
+        "Floating background particles",
+        "Social icons with neon hover effects",
+        "Form validation with animated feedback"
+      ]
+    }
+  },
+  "animations_and_transitions": {
+    "page_transitions": [
+      "Smooth route transitions using Barba.js",
+      "Exit and entry animations",
+      "No hard page reloads"
+    ],
+    "scroll_animations": [
+      "GSAP ScrollTrigger",
+      "Depth and parallax effects",
+      "Text reveal animations"
+    ]
+  },
+  "3d_requirements": {
+    "engine": "React Three Fiber",
+    "constraints": [
+      "Optimized low-poly models",
+      "Lazy loading of 3D scenes",
+      "Performance-friendly lighting",
+      "Graceful fallback for low-end devices"
+    ]
+  },
+  "project_structure": {
+    "expected_folders": [
+      "/app",
+      "/components",
+      "/components/ui",
+      "/components/three",
+      "/components/animations",
+      "/hooks",
+      "/styles",
+      "/public"
+    ]
+  },
+  "code_quality_rules": [
+    "Strict TypeScript typing",
+    "Reusable components",
+    "Clean folder organization",
+    "No unused code",
+    "SEO optimized metadata",
+    "Performance-first mindset"
+  ],
+  "responsiveness_and_performance": {
+    "mobile_first": true,
+    "adaptive_3d": true,
+    "lazy_loading": true,
+    "lighthouse_focus": true
+  },
+  "final_expectations": [
+    "Fully functional animated portfolio website",
+    "Visually premium and futuristic",
+    "Gen-Z aesthetic with advanced animations",
+    "Production-ready Next.js application",
+    "No placeholders or boilerplate UI"
+  ],
+  "execution_instruction": "Start implementation immediately. Do not ask clarifying questions. Follow this specification step-by-step and deliver a polished, high-quality result."
+}
