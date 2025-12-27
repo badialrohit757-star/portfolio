@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { insertMessageSchema, insertProjectSchema, projects, messages } from './schema';
+export * from './schema';
 
 export const errorSchemas = {
   validation: z.object({
